@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  scrollbar-width: thin;
+}
+
+.glass {
+  background: rgba(10, 10, 12, 0.65);
+  backdrop-filter: blur(14px);
+}
+

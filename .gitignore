@@ -1,0 +1,77 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+frontend/dist/
+compiler-engine/build/
+compiler-engine/out/
+*.exe
+*.dll
+*.so
+*.dylib
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# Logs & debug
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors & IDE
+.idea/
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/extensions.json
+
+# Cursor / local agent artifacts
+.cursor/
+*.cursor/
+
+# Test & coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# CMake / C++ generated (if Flex/Bison regenerated locally)
+compiler-engine/**/CMakeCache.txt
+compiler-engine/**/CMakeFiles/
+compiler-engine/**/*.dir/
+compiler-engine/**/Makefile
+compiler-engine/**/*.cmake
+!compiler-engine/CMakeLists.txt
+
+# Vite / TypeScript cache
+*.tsbuildinfo
+.vite/
+
+# Misc
+.cache/
+.temp/
+tmp/
+*.bak
+*.tmp
+
+# OneDrive conflict files
+*.odtmp
+~$*

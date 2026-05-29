@@ -1,0 +1,27 @@
+{
+  "name": "smart-compiler-studio",
+  "description": "Educational compiler IDE with N-Gram syntax auto-correction, AST visualization, and compiler phase pipeline",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm-run-all -p dev:backend dev:frontend",
+    "dev:frontend": "npm --workspace frontend run dev",
+    "dev:backend": "npm --workspace backend run dev",
+    "build": "npm-run-all build:engine build:backend build:frontend",
+    "build:frontend": "npm --workspace frontend run build",
+    "build:backend": "npm --workspace backend run build",
+    "build:engine": "cmake -S compiler-engine -B compiler-engine/build && cmake --build compiler-engine/build --config Release",
+    "start": "npm-run-all -p start:backend start:frontend",
+    "start:frontend": "npm --workspace frontend run preview -- --host --port 5173",
+    "start:backend": "npm --workspace backend run start"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
+  }
+}
+
